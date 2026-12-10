@@ -1,0 +1,14 @@
+---
+/* HLTP Construction Services mark: architectural gable roof + H structural pillars. */
+interface Props {
+	class?: string;
+}
+const { class: className } = Astro.props;
+---
+
+<svg class:list={['logo-mark', className]} viewBox="0 0 28 28" aria-hidden="true" focusable="false">
+	<path class="logo-mark__beam" d="M3 12.5 14 3l11 9.5v3.2L14 6.4 3 15.7Z"></path>
+	<rect class="logo-mark__post" x="6" y="13" width="4.5" height="12"></rect>
+	<rect class="logo-mark__post logo-mark__post--b" x="17.5" y="13" width="4.5" height="12"></rect>
+	<rect class="logo-mark__beam" x="10.5" y="17.5" width="7" height="3.2"></rect>
+</svg>
